@@ -89,3 +89,7 @@ Copied text is used for one reply (until **Send 发送**) and for at most 15 min
 - `Keyboard/` – the keyboard: reads the text box, calls the AI, replaces the text.
 - `Shared/` – settings and the AI request, used by both.
 - `Config/` – Info.plist and entitlements (shared App Group `group.com.rewritekb.a7f3`).
+
+## License
+
+MIT. See [LICENSE](LICENSE).
